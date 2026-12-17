@@ -54,13 +54,14 @@ export function LocationSection() {
       </div>
 
       <div className="container">
-        <div className="split-layout reverse-mobile">
+        <div className="location-stack-layout">
 
-          {/* LEFT — Cards de Unidades */}
-          <div className="loc-info reveal">
+          {/* TOP — Cards de Unidades (2x2) */}
+          <div className="loc-info reveal" style={{ width: "100%" }}>
             <h2>Sua <span className="highlight-yellow">arte</span> começa <span className="highlight-yellow">aqui</span>.</h2>
             <p>Escolha a unidade mais perto de você e venha tomar um café com a gente.</p>
 
+            <div className="units-grid-2x2">
             {siteData.unidades.map((unit, index) => (
               <div
                 key={index}
@@ -110,6 +111,7 @@ export function LocationSection() {
                 </div>
               </div>
             ))}
+            </div>
           </div>
 
           {/* RIGHT — Formulário */}

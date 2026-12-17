@@ -252,7 +252,7 @@ export const coursesData: Record<string, any> = {
     "contentTitle": "O que é o Cartoon Kids?",
     "contentParagraphs": [
       "<p>Curso dirigido de desenho Cartoon, desenvolvido para crianças que estão dando seus <strong>primeiros passos no universo artístico</strong>, com atividades conduzidas pelo professor e adaptadas ao desenvolvimento individual de cada aluno.</p>",
-      "<p>Com <strong>duração de até 60 horas</strong>, é ideal para crianças de <strong>6 a 7 anos</strong> aprenderem de forma lúdica, criativa e no seu próprio ritmo.</p>"
+      "<p>Com <strong>duração de até 60 horas</strong>, é ideal para crianças de <strong>até 7 anos</strong> aprenderem de forma lúdica, criativa e no seu próprio ritmo.</p>"
     ],
     "cards": [
       {
@@ -269,7 +269,7 @@ export const coursesData: Record<string, any> = {
         "icon": "fas fa-child",
         "title": "Para quem é",
         "items": [
-          "Crianças de 6 anos a 7 anos",
+          "Para crianças de até 7 anos",
           "Iniciantes no universo artístico",
           "Duração: até 60 horas",
           "Acompanhamento individualizado"

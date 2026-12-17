@@ -7,7 +7,8 @@ import "./parceiro.css";
 const DEFAULT_WHATSAPP_NUMBER = '5521976406960';
 const UNIT_WHATSAPP: Record<string, string> = {
   'Tijuca': '5521967261725',
-  'Méier': '5521976406960'
+  'Méier': '5521976406960',
+  'NorteShopping': '5521992974019'
 };
 
 function FormContent() {
@@ -44,7 +45,7 @@ function FormContent() {
     setFormData(prev => ({
       ...prev,
       restaurant: restaurant,
-      unit: ["Tijuca", "Méier", "Gávea", "Outra/Quero entender"].includes(unit) ? unit : "",
+      unit: ["Tijuca", "Méier", "Gávea", "NorteShopping", "Outra/Quero entender"].includes(unit) ? unit : "",
       utm: utm
     }));
 
@@ -132,7 +133,7 @@ function FormContent() {
             <div className="partner-badges">
               <span className="partner-badge"><i className="fas fa-gift"></i> Aula experimental grátis</span>
               <span className="partner-badge"><i className="fas fa-pencil-alt"></i> A partir de 6 anos</span>
-              <span className="partner-badge"><i className="fas fa-map-marker-alt"></i> Méier, Tijuca e Gávea</span>
+              <span className="partner-badge"><i className="fas fa-map-marker-alt"></i> Méier, Tijuca, Gávea e NorteShopping</span>
             </div>
             <a href="#form" className="btn btn-primary btn-lg">Quero garantir minha vaga</a>
           </div>
@@ -211,6 +212,7 @@ function FormContent() {
                     <option value="Tijuca">Tijuca</option>
                     <option value="Méier">Méier</option>
                     <option value="Gávea">Gávea</option>
+                    <option value="NorteShopping">NorteShopping</option>
                     <option value="Outra/Quero entender">Outra / Quero entender</option>
                   </select>
                 </div>
