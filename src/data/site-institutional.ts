@@ -73,7 +73,7 @@ export const siteData = {
       { id: "realismo", name: "Desenho Realista", image: "/images/cursos/realismo-card.png", href: "/cursos/realismo" },
       { id: "cartoon", name: "Cartoon", image: "/images/cursos/cartoon-card.png", href: "/cursos/cartoon" },
       { id: "hq", name: "HQ", image: "/images/cursos/hq-card.png", href: "/cursos/hq" },
-      { id: "pintura", name: "Pintura em Tela", image: "/images/cursos/pintura-card.png", href: "/cursos/pintura-em-tela" },
+      { id: "cartoon-kids", name: "Cartoon Kids", image: "/images/cursos/cartoon-card.png", href: "/cursos/cartoon-kids" },
       { id: "moda", name: "Moda", image: "/images/cursos/moda-card.png", href: "/cursos/moda" },
       { id: "cenario", name: "Cenário e Ambientação", image: "/images/cursos/cenario-card.png", href: "/cursos/cenario-e-ambientacao" },
       { id: "comunicacao", name: "Comunicação Visual", image: "/images/cursos/comunicacao-visual-card.png", href: "/cursos/comunicacao-visual" }
@@ -100,6 +100,13 @@ export const siteData = {
       { day: "Quinta", slots: ["08h às 10h", "10h às 12h", "14h às 16h", "16h às 18h", "18h às 20h"] },
       { day: "Sexta", slots: ["08h às 10h", "10h às 12h", "14h às 16h", "16h às 18h", "18h às 20h"] },
       { day: "Sábado", slots: ["08h às 10h", "10h às 12h", "12h às 14h", "14h às 16h", "-"] },
+    ],
+    norteshopping: [
+      { day: "Terça", slots: ["09h às 11h", "14h às 16h", "16h às 18h", "-", "-"] },
+      { day: "Quarta", slots: ["10h às 12h", "14h às 16h", "16h às 18h", "18h às 20h", "-"] },
+      { day: "Quinta", slots: ["09h às 11h", "14h às 16h", "16h às 18h", "-", "-"] },
+      { day: "Sexta", slots: ["09h às 11h", "13h às 15h", "15h às 17h", "17h às 19h", "-"] },
+      { day: "Sábado", slots: ["08h às 10h", "10h às 12h", "13h às 15h", "14h às 16h", "-"] },
     ]
   },
   unidades: [
@@ -135,6 +142,17 @@ export const siteData = {
       whatsappLink: "5521974643331",
       email: "obagavea@gmail.com",
       map: "https://maps.app.goo.gl/n2771CpQLBE8hQsG8"
+    },
+    {
+      name: "NorteShopping",
+      slug: "norteshopping",
+      address1: "Av. Dom Hélder Câmara, 5200 - Sala 1017",
+      address2: "Cachambi, Rio de Janeiro - RJ",
+      cep: "CEP: 20771-004",
+      whatsapp: "(21) 99297-4019",
+      whatsappLink: "5521992974019",
+      email: "obanorteshopping@gmail.com",
+      map: "https://www.google.com/maps/search/?api=1&query=Av.+Dom+Hélder+Câmara,+5200+-+Cachambi,+Rio+de+Janeiro+-+RJ,+20771-004"
     }
   ],
   faq: [
