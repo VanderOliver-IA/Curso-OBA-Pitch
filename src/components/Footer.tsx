@@ -39,6 +39,10 @@ export function Footer() {
                   <i className="fab fa-whatsapp"></i>
                   <span>OBA Gávea</span>
                 </a>
+                <a href="https://wa.me/5521992974019" target="_blank" rel="noopener noreferrer" className="popover-btn btn-gavea" onClick={() => setIsWhatsAppMenuOpen(false)}>
+                  <i className="fab fa-whatsapp"></i>
+                  <span>OBA NorteShopping</span>
+                </a>
               </div>
             </div>
           )}

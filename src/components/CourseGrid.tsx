@@ -5,7 +5,7 @@ const courses = [
   { id: "realismo", name: "Desenho Realista", img: "realismo-card" },
   { id: "cartoon", name: "Cartoon", img: "cartoon-card" },
   { id: "hq", name: "HQ", img: "hq-card" },
-  { id: "pintura-em-tela", name: "Pintura em Tela", img: "pintura-card" },
+  { id: "cartoon-kids", name: "Cartoon Kids", img: "cartoon-card" },
   { id: "moda", name: "Moda", img: "moda-card" },
   { id: "cenario-e-ambientacao", name: "Cenário e Ambientação", img: "cenario-card" },
   { id: "comunicacao-visual", name: "Comunicação Visual", img: "comunicacao-visual-card" }

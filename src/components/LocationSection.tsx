@@ -183,7 +183,7 @@ export function LocationSection() {
                     <option value="Desenho Realista">Desenho Realista</option>
                     <option value="Cartoon">Cartoon</option>
                     <option value="HQ">HQ</option>
-                    <option value="Pintura em Tela">Pintura em Tela</option>
+                    <option value="Cartoon Kids">Cartoon Kids</option>
                     <option value="Moda">Moda</option>
                     <option value="Cenário">Cenário e Ambientação</option>
                     <option value="Comunicação Visual">Comunicação Visual</option>

@@ -242,44 +242,44 @@ export const coursesData: Record<string, any> = {
       "description": "A primeira aula é para você sentir a energia da OBA na prática. Sem compromisso."
     }
   },
-  "pintura-em-tela": {
-    "taglineIcon": "🖼️",
-    "tagline": "Cores e texturas: transforme telas em emoção",
-    "title": "Pintura em Tela",
-    "heroDescription": "Domine a técnica e encontre seu próprio estilo com nossos mentores\n\n                    especialistas. Uma jornada completa do básico ao avançado.",
-    "imageDesktop": "/images/hero-desktop/pintura-desktop.png",
-    "imageMobile": "/images/hero-mobile/pintura-mobile.png",
-    "contentTitle": "O que é Pintura em Tela?",
+  "cartoon-kids": {
+    "taglineIcon": "🎨",
+    "tagline": "Primeiros passos no universo artístico com muita diversão",
+    "title": "Cartoon Kids",
+    "heroDescription": "Curso dirigido de desenho Cartoon, desenvolvido para crianças que estão dando seus primeiros passos no universo artístico, com atividades conduzidas pelo professor e adaptadas ao desenvolvimento individual de cada aluno.",
+    "imageDesktop": "/images/hero-desktop/cartoon-desktop.png",
+    "imageMobile": "/images/hero-mobile/cartoon-mobile.png",
+    "contentTitle": "O que é o Cartoon Kids?",
     "contentParagraphs": [
-      "<p>Ã‰ o curso para quem quer trabalhar <strong>cores, técnicas e expressão artística</strong> através da",
-      "pintura. Uma jornada relaxante e profunda pelo mundo das tintas, pincéis e texturas.</p>"
+      "<p>Curso dirigido de desenho Cartoon, desenvolvido para crianças que estão dando seus <strong>primeiros passos no universo artístico</strong>, com atividades conduzidas pelo professor e adaptadas ao desenvolvimento individual de cada aluno.</p>",
+      "<p>Com <strong>duração de até 60 horas</strong>, é ideal para crianças de <strong>6 a 7 anos</strong> aprenderem de forma lúdica, criativa e no seu próprio ritmo.</p>"
     ],
     "cards": [
       {
-        "icon": "fas fa-palette",
+        "icon": "fas fa-smile",
         "title": "O que você explora",
         "items": [
-          "Teoria das cores na prática",
-          "Técnicas de óleo e acrílica",
-          "Luz, sombra e profundidade",
-          "Expressão pessoal e estilo"
+          "Primeiros passos no desenho Cartoon",
+          "Criação de personagens divertidos",
+          "Atividades conduzidas pelo professor",
+          "Desenvolvimento da coordenação e criatividade"
         ]
       },
       {
-        "icon": "fas fa-heart",
+        "icon": "fas fa-child",
         "title": "Para quem é",
         "items": [
-          "A partir dos 12 anos",
-          "Iniciantes e entusiastas da arte",
-          "Quem busca um hobby terapêutico",
-          "Artistas em desenvolvimento"
+          "Crianças de 6 anos a 7 anos",
+          "Iniciantes no universo artístico",
+          "Duração: até 60 horas",
+          "Acompanhamento individualizado"
         ]
       }
     ],
     "highlight": {
-      "icon": "fas fa-brush",
-      "title": "Técnica e Expressão",
-      "description": "A primeira aula é para você sentir a energia da OBA na prática. Sem compromisso."
+      "icon": "fas fa-star",
+      "title": "Aula Experimental Grátis",
+      "description": "Agende uma aula experimental gratuita para seu filho conhecer a energia da OBA na prática. Sem compromisso."
     }
   },
   "realismo": {

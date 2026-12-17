@@ -14,7 +14,7 @@ export function FAQAccordion() {
     },
     {
       pergunta: "Quais cursos estarão disponíveis na Gávea?",
-      resposta: "A OBA oferece cursos como Mangá, Cartoon & HQ, Desenho Realista, Moda, Pintura em Tela, Comunicação Visual e Cenário & Ambientação."
+      resposta: "A OBA oferece cursos como Mangá, Cartoon & HQ, Cartoon Kids, Desenho Realista, Moda, Comunicação Visual e Cenário & Ambientação."
     },
     {
       pergunta: "Onde fica a OBA Gávea?",

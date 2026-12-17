@@ -98,7 +98,7 @@ export function FormularioAgendamento() {
                   <option value="Mangá">Mangá</option>
                   <option value="Cartoon & HQ">Cartoon & HQ</option>
                   <option value="Desenho Realista">Desenho Realista</option>
-                  <option value="Pintura em Tela">Pintura em Tela</option>
+                  <option value="Cartoon Kids">Cartoon Kids</option>
                   <option value="Moda">Moda</option>
                   <option value="Cenário & Ambientação">Cenário & Ambientação</option>
                   <option value="Comunicação Visual">Comunicação Visual</option>

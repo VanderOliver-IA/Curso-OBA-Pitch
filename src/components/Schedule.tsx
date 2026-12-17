@@ -4,7 +4,7 @@ import { useState } from "react";
 import { siteData } from "@/data/site-institutional";
 
 export function Schedule() {
-  const [unit, setUnit] = useState<"meier" | "tijuca" | "gavea">("meier");
+  const [unit, setUnit] = useState<"meier" | "tijuca" | "gavea" | "norteshopping">("meier");
 
   return (
     <section id="horarios" className="schedule section-padding">
@@ -47,6 +47,12 @@ export function Schedule() {
               onClick={() => setUnit("gavea")}
             >
               Unidade Gávea
+            </button>
+            <button 
+              className={`toggle-btn ${unit === "norteshopping" ? "active" : ""}`} 
+              onClick={() => setUnit("norteshopping")}
+            >
+              Unidade NorteShopping
             </button>
           </div>
         </div>

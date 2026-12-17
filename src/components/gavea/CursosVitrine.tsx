@@ -16,7 +16,7 @@ export function CursosVitrine() {
       icone: "fa-eye"
     },
     {
-      titulo: "Pintura em Tela",
+      titulo: "Cartoon Kids",
       descricao: "Para explorar cor, composição e expressão artística.",
       icone: "fa-palette"
     },
