@@ -9381,3 +9381,21 @@ footer {
     text-align: center;
   }
 }
+
+/* === Carrossel horizontal de horários no Mobile === */
+@media (max-width: 768px) {
+  .schedule-grid {
+    display: flex !important;
+    flex-direction: row !important;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 14px;
+    padding-bottom: 12px;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .schedule-grid .schedule-day {
+    flex: 0 0 160px;
+    scroll-snap-align: start;
+  }
+}

@@ -34,25 +34,25 @@ export function Schedule() {
               className={`toggle-btn ${unit === "meier" ? "active" : ""}`} 
               onClick={() => setUnit("meier")}
             >
-              Unidade Méier
+              Méier
             </button>
             <button 
               className={`toggle-btn ${unit === "tijuca" ? "active" : ""}`} 
               onClick={() => setUnit("tijuca")}
             >
-              Unidade Tijuca
+              Tijuca
             </button>
             <button 
               className={`toggle-btn ${unit === "gavea" ? "active" : ""}`} 
               onClick={() => setUnit("gavea")}
             >
-              Unidade Gávea
+              Gávea
             </button>
             <button 
               className={`toggle-btn ${unit === "norteshopping" ? "active" : ""}`} 
               onClick={() => setUnit("norteshopping")}
             >
-              Unidade NorteShopping
+              NorteShopping
             </button>
           </div>
         </div>
