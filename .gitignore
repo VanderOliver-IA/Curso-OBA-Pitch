@@ -1,3 +1,31 @@
 node_modules
 .next
 .next/
+
+# migração GitHub 2026-12-22
+.env*
+*.pem
+*.key
+*.p12
+*.pfx
+.npmrc
+.netrc
+node_modules/
+dist/
+build/
+out/
+.venv/
+venv/
+__pycache__/
+.gradle/
+target/
+coverage/
+.turbo/
+.cache/
+credentials/
+id_rsa*
+id_ed25519*
+*.session
+
+# migração GitHub 2026-12-22
+allchat-*.md
